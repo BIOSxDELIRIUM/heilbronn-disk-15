@@ -1,0 +1,34 @@
+== data/table0.json.gz
+original: CONTRADICTION 2.9 s
+bound_too_good             rejected 4 of 4   {'error: lower bound': 3, 'error: log upper bound': 1}
+main_multiplier_missing    rejected 8 of 8   {'error: upper bound': 5, 'error: lower bound': 2, 'error: log lower bound': 1}
+multiplier_doubled         rejected 8 of 8   {'error: lower bound': 3, 'error: upper bound': 3, 'error: no contradiction': 2}
+negative_multiplier        rejected 8 of 8   {'error: multiplier': 8}
+no_such_row                rejected 8 of 8   {'error: multiplier': 8}
+another_triple             rejected 8 of 8   {'error: lower bound': 3, 'error: upper bound': 2, 'error: log upper bound': 2}
+row_replaced               rejected 7 of 7   {'error: upper bound': 4, 'error: no contradiction': 2, 'error: log lower bound': 1}
+negative_index             rejected 8 of 8   {'error: triple number': 8}
+sign_changed               rejected 8 of 8   {'error: affine signs contradict': 3, 'error: hull order': 2, 'error: Plucker signs contradict': 1}
+round_missing              rejected 8 of 8   {'a box, no contradiction': 3, 'error: upper bound': 3, 'error: no contradiction': 2}
+last_claims_missing        rejected 8 of 8   {'a box, no contradiction': 8}
+unsupported_zero           rejected 8 of 8   {'error: no contradiction': 8}
+half_of_a_split            rejected 8 of 8   {'error: round after a contradiction': 5, 'error: a branch of the split is not closed': 3}
+split_outside_box          rejected 8 of 8   {'error: split': 8}
+TOTAL 107 rejected 107 accepted []
+== data/table1.json.gz
+original: CONTRADICTION 1.1 s
+bound_too_good             rejected 2 of 2   {'error: log upper bound': 2}
+main_multiplier_missing    rejected 8 of 8   {'error: no contradiction': 6, 'error: log lower bound': 2}
+multiplier_doubled         rejected 8 of 8   {'error: no contradiction': 4, 'error: log lower bound': 4}
+negative_multiplier        rejected 8 of 8   {'error: multiplier': 8}
+no_such_row                rejected 8 of 8   {'error: multiplier': 8}
+another_triple             rejected 8 of 8   {'error: log upper bound': 5, 'error: log lower bound': 3}
+row_replaced               rejected 6 of 6   {'error: no contradiction': 5, 'error: log upper bound': 1}
+negative_index             rejected 8 of 8   {'error: triple number': 8}
+sign_changed               rejected 8 of 8   {'error: affine signs contradict': 3, 'error: hull order': 2, 'error: Plucker signs contradict': 1}
+round_missing              rejected 8 of 8   {'a box, no contradiction': 5, 'error: no contradiction': 3}
+last_claims_missing        rejected 8 of 8   {'a box, no contradiction': 8}
+unsupported_zero           rejected 8 of 8   {'error: no contradiction': 8}
+half_of_a_split            rejected 8 of 8   {'error: round after a contradiction': 5, 'error: a branch of the split is not closed': 3}
+split_outside_box          rejected 8 of 8   {'error: split': 8}
+TOTAL 104 rejected 104 accepted []

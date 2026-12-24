@@ -1,0 +1,19 @@
+name: check
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  short:                                     # everything except the enumeration (17 core-hours, see replay.sh)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - run: shasum -a 256 -c SHA256SUMS
+      - run: bash build.sh
+      - run: bash check/constants.sh
+      - run: cd check && python3 caps.py
+      - run: mkdir -p work && python3 last/local_exact.py data/n15.json work/reference15.json
+      - run: python3 last/check.py --words data/list15.txt --jobs 3 --boxes work/box.json data/table?.json.gz
+      - run: python3 last/final15.py work/box.json last/reference15.json
