@@ -30,6 +30,10 @@ Besides these programs there are the compiler and the machine; nothing else has 
 
 `data/list15.txt`: the three tables that survive the enumeration (hull size, signs of the 455 triples in lexicographic order). `data/table0..2.json.gz`: their certificates. `data/n15.json`: starting values for `local_exact.py`, taken from github.com/tejstead/heilbronn-site; nothing depends on their accuracy. `data/circle-n15/coordinates.txt`: the arrangement to 60 decimals.
 
+## Also here
+
+`DISK_11_TO_14.md`: an independent check of Rhys Chappell's theorems for 11, 12, 13 and 14 points in a disk, made with the same programs. All four are confirmed.
+
 ## Credits and licence
 
 The arrangement was found by David Cantrell (2006-2007). The method and the search program are Rhys Chappell's: *Optimal Heilbronn configurations*, December 2026, https://doi.org/10.5281/zenodo.25134829, MIT licence (`search/LICENSE.chappell`). We added the bounds for this case, the inequalities of the disk at every level, and the proof stream. The checkers, the gluing program and the treatment of the last three tables are ours. BIOSxDELIRIUM lab, with Claude Opus 5.6, December 2026. MIT licence.
