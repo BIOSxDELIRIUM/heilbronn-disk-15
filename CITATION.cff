@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this proof package, certificates, or checkers, please cite this artifact."
+title: "Heilbronn's Triangle Problem for 15 Points in a Disk: Proof Package"
+abstract: "Computer-assisted optimality and uniqueness proof package for David Cantrell's 15-point arrangement in a closed disk of area one (Heilbronn's triangle problem), with independent standard-library checkers and reproducible certificates."
+type: software
+authors:
+  - family-names: "Fadeev"
+    given-names: "Ernest"
+    affiliation: "BIOS × Delirium Research Lab"
+  - name: "BIOS × Delirium Research Lab"
+repository-code: "https://github.com/BIOSxDELIRIUM/heilbronn-disk-15"
+url: "https://github.com/BIOSxDELIRIUM/heilbronn-disk-15"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-24"
+keywords:
+  - heilbronn-triangle-problem
+  - discrete-geometry
+  - computer-assisted-proof
+  - reproducible-research
